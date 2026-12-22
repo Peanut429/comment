@@ -1,0 +1,12 @@
+{
+  "defaultAccount": "ks-main",
+  "accounts": {
+    "ks-main": {
+      "platform": "kuaishou",
+      "port": 3766,
+      "browserPath": "/Applications/ego lite.app/Contents/MacOS/ego lite",
+      "profileDirectory": "Profile 3",
+      "profileNote": "ego 浏览器 - 您的 ego (Profile 3)"
+    }
+  }
+}
